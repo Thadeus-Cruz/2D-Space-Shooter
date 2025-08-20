@@ -1,0 +1,1 @@
+Just download the Repo and Run index.html and you're ready to go.
